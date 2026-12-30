@@ -1,7 +1,7 @@
 # personal-expense-tracker
 A Python command-line expense tracker with CSV-based storage, spending summaries, and input validation.
 
-# Python Expense Tracker
+# Personal Expense Tracker
 
 A command-line expense tracking application built with Python. Users can record expenses, track their spending, and view summaries by category. Expense data is saved locally using CSV files, allowing information to persist between sessions.
 
@@ -42,7 +42,7 @@ No external libraries are required.
 2. Navigate to the project directory:
 
    ```bash
-   cd python-expense-tracker
+   cd personal-expense-tracker
    ```
 
 3. Run the application:
