@@ -36,7 +36,7 @@ No external libraries are required.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Aarush-ai288/python-expense-tracker.git
+   git clone https://github.com/Aarush-ai288/personal-expense-tracker.git
    ```
 
 2. Navigate to the project directory:
