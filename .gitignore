@@ -1,0 +1,14 @@
+# Personal expense data
+expenses.csv
+
+# Python-generated files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor files
+.vscode/
+.idea/
