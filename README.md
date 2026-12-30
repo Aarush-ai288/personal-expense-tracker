@@ -111,8 +111,8 @@ The CSV file is created automatically when an expense is added. Existing expense
 ## Project Structure
 
 ```text
-python-expense-tracker/
-├── expense_tracker.py
+personal-expense-tracker/
+├── personal_expense_tracker.py
 ├── README.md
 └── .gitignore
 ```
